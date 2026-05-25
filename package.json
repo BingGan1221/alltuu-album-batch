@@ -1,0 +1,16 @@
+{
+  "name": "alltuu-album-batch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node src/login.js",
+    "create": "node src/create.js",
+    "dry-run": "node src/create.js --dry-run"
+  },
+  "dependencies": {
+    "playwright": "^1.54.2",
+    "read-excel-file": "^9.0.10",
+    "write-excel-file": "^4.0.7"
+  }
+}
